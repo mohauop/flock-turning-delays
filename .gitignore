@@ -1,0 +1,12 @@
+__pycache__/
+*.nbi
+*.nbc
+
+# the GPS records are not ours to share; see README.md
+*.npz
+
+# written by the scripts
+figures/
+paper/
+interface/
+pre/

@@ -1,0 +1,158 @@
+[
+ {
+  "near": 100.0,
+  "delays": "refined",
+  "least": 0.5,
+  "free_home": {
+   "r": -0.347791,
+   "birds": 9
+  },
+  "published": {
+   "r": 0.613608,
+   "birds": 9
+  }
+ },
+ {
+  "near": 100.0,
+  "delays": "refined",
+  "least": 0.9,
+  "free_home": {
+   "r": -0.256175,
+   "birds": 9
+  },
+  "published": {
+   "r": 0.793733,
+   "birds": 9
+  }
+ },
+ {
+  "near": 100.0,
+  "delays": "refined",
+  "least": 0.99,
+  "free_home": {
+   "r": 0.048255,
+   "birds": 8
+  },
+  "published": {
+   "r": 0.882746,
+   "birds": 9
+  }
+ },
+ {
+  "near": 100.0,
+  "delays": "time grid",
+  "least": 0.5,
+  "free_home": {
+   "r": -0.299847,
+   "birds": 9
+  },
+  "published": {
+   "r": 0.594273,
+   "birds": 9
+  }
+ },
+ {
+  "near": 100.0,
+  "delays": "time grid",
+  "least": 0.9,
+  "free_home": {
+   "r": -0.182667,
+   "birds": 9
+  },
+  "published": {
+   "r": 0.786151,
+   "birds": 9
+  }
+ },
+ {
+  "near": 100.0,
+  "delays": "time grid",
+  "least": 0.99,
+  "free_home": {
+   "r": 0.259811,
+   "birds": 8
+  },
+  "published": {
+   "r": 0.880047,
+   "birds": 9
+  }
+ },
+ {
+  "near": 10.0,
+  "delays": "refined",
+  "least": 0.5,
+  "free_home": {
+   "r": -0.187382,
+   "birds": 9
+  },
+  "published": {
+   "r": 0.58598,
+   "birds": 9
+  }
+ },
+ {
+  "near": 10.0,
+  "delays": "refined",
+  "least": 0.9,
+  "free_home": {
+   "r": -0.171391,
+   "birds": 9
+  },
+  "published": {
+   "r": 0.557295,
+   "birds": 9
+  }
+ },
+ {
+  "near": 10.0,
+  "delays": "refined",
+  "least": 0.99,
+  "free_home": {
+   "r": 0.268521,
+   "birds": 9
+  },
+  "published": {
+   "r": 0.356178,
+   "birds": 9
+  }
+ },
+ {
+  "near": 10.0,
+  "delays": "time grid",
+  "least": 0.5,
+  "free_home": {
+   "r": -0.144879,
+   "birds": 9
+  },
+  "published": {
+   "r": 0.567798,
+   "birds": 9
+  }
+ },
+ {
+  "near": 10.0,
+  "delays": "time grid",
+  "least": 0.9,
+  "free_home": {
+   "r": -0.130119,
+   "birds": 9
+  },
+  "published": {
+   "r": 0.543013,
+   "birds": 9
+  }
+ },
+ {
+  "near": 10.0,
+  "delays": "time grid",
+  "least": 0.99,
+  "free_home": {
+   "r": 0.294366,
+   "birds": 9
+  },
+  "published": {
+   "r": 0.377585,
+   "birds": 9
+  }
+ }
+]
