@@ -79,3 +79,8 @@ no evidence for leaders. `python check_tracks.py --help` lists the settings.
   copies go through
 * `influence.py`: pull, the direct measure of influence
 * `turning.py`, `pigeons.py`, `common.py`: helpers
+
+## License
+
+The code and the results in this repository are under the MIT license (see `LICENSE`). The GPS records of the pigeons are not
+part of this repository, and the license does not cover them.
