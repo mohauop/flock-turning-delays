@@ -1,7 +1,8 @@
 # Turning delays in flocks
 
-Code and results for the study *Who turns first is not who leads: Turning delays cannot tell leadership from reaction time in
-flocks* (manuscript in preparation, not peer reviewed).
+**Read the paper: [Who turns first is not who leads: Turning delays cannot tell leadership from reaction time in
+flocks](preprint/who-turns-first-is-not-who-leads.pdf)** (PDF, 16 pages), by Mohammed Nadir Bettahar. Preprint of December 26,
+2026, not peer reviewed. This repository also holds the code and all results of the study.
 
 When a flock of pigeons turns, some birds turn a moment before the others. Nagy et al. (Nature 464, 890, 2010) read these
 delays as leadership. Do they show who leads?
@@ -18,11 +19,12 @@ What we find:
    takes.
 
 > **Made with AI.** Most of this work, including the code, was done by a generative AI system (Claude Opus 5.6, Anthropic)
-> at the request of the owner of this repository, in December 2026. No expert has reviewed it yet. Please check it before you
-> rely on it.
+> at the request of the author, in December 2026. The paper says what the author has checked. No expert has reviewed it yet,
+> and the derivations still need an independent check. Please check it before you rely on it.
 
 | Folder | What is in it |
 |---|---|
+| `preprint/` | the paper as a PDF |
 | `code/` | everything needed to repeat the work |
 | `results/` | the output of every step. The `.json` files hold the results, the `.pkl` files hold single simulated flights |
 
@@ -80,7 +82,13 @@ no evidence for leaders. `python check_tracks.py --help` lists the settings.
 * `influence.py`: pull, the direct measure of influence
 * `turning.py`, `pigeons.py`, `common.py`: helpers
 
+## How to cite
+
+M. N. Bettahar, Who turns first is not who leads: Turning delays cannot tell leadership from reaction time in flocks, preprint
+(December 26, 2026), https://github.com/mohauop/flock-turning-delays
+
 ## License
 
-The code and the results in this repository are under the MIT license (see `LICENSE`). The GPS records of the pigeons are not
-part of this repository, and the license does not cover them.
+The code and the results in this repository are under the MIT license (see `LICENSE`). The license does not cover the paper:
+the PDF in `preprint/` is © 2026 Mohammed Nadir Bettahar, all rights reserved. It does not cover the GPS records of the pigeons
+either, which are not part of this repository.
