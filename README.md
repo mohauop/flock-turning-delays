@@ -1,7 +1,7 @@
 # Turning delays in flocks
 
 **Read the paper: [Who turns first is not who leads: Turning delays cannot tell leadership from reaction time in
-flocks](preprint/who-turns-first-is-not-who-leads.pdf)** (PDF, 16 pages), by Mohammed Nadir Bettahar. Preprint, version 2,
+flocks](preprint/who-turns-first-is-not-who-leads.pdf)** (PDF, 16 pages), by Mohammed Nadir Bettahar. Preprint, version 3,
 December 26, 2026, not peer reviewed. This repository also holds the code and all results of the study.
 
 When a flock of pigeons turns, some birds turn a moment before the others. Nagy et al. (Nature 464, 890, 2010) read these
@@ -19,8 +19,9 @@ What we find:
    takes.
 
 > **Made with AI.** Most of this work, including the code, was done by a generative AI system (Claude Opus 5.6, Anthropic)
-> at the request of the author, in December 2026. The paper says what the author has checked. No expert has reviewed it yet,
-> and the derivations still need an independent check. Please check it before you rely on it.
+> at the request of the author, in December 2026. The author has read the paper, run part of the code again, compared the main
+> references, and checked the derivations in Appendix A by hand. No independent expert has reviewed it yet. Please check it
+> before you rely on it.
 
 | Folder | What is in it |
 |---|---|
@@ -84,17 +85,19 @@ no evidence for leaders. `python check_tracks.py --help` lists the settings.
 
 ## Versions of the paper
 
+* **Version 3** (December 26, 2026) says in the AI Use Disclosure that the author has checked every step of the derivations in
+  Appendix A by hand, with notes prepared by the AI system. Nothing else has changed.
 * **Version 2** (December 26, 2026) corrects one sentence in Appendix A and the argument in Sec. V D that used it. Version 1
   said about birds of equal influence that start turns on their own: the delay between two of them is never longer than their
   response times. This is only true if all birds watch each other equally. If each bird watches only a few others, delays can
   add up from bird to bird. A few other sentences are more exact now, and Eq. (A8) is new. All numbers and the main results are
   the same.
-* **Version 1** (December 26, 2026) is in the history of this repository.
+* **Version 1** (December 26, 2026) was the first version. All versions are in the history of this repository.
 
 ## How to cite
 
 M. N. Bettahar, Who turns first is not who leads: Turning delays cannot tell leadership from reaction time in flocks, preprint,
-version 2 (December 26, 2026), https://github.com/mohauop/flock-turning-delays
+version 3 (December 26, 2026), https://github.com/mohauop/flock-turning-delays
 
 ## License
 
