@@ -1,8 +1,8 @@
 # Turning delays in flocks
 
 **Read the paper: [Who turns first is not who leads: Turning delays cannot tell leadership from reaction time in
-flocks](preprint/who-turns-first-is-not-who-leads.pdf)** (PDF, 16 pages), by Mohammed Nadir Bettahar. Preprint of December 26,
-2026, not peer reviewed. This repository also holds the code and all results of the study.
+flocks](preprint/who-turns-first-is-not-who-leads.pdf)** (PDF, 16 pages), by Mohammed Nadir Bettahar. Preprint, version 2,
+December 26, 2026, not peer reviewed. This repository also holds the code and all results of the study.
 
 When a flock of pigeons turns, some birds turn a moment before the others. Nagy et al. (Nature 464, 890, 2010) read these
 delays as leadership. Do they show who leads?
@@ -82,10 +82,19 @@ no evidence for leaders. `python check_tracks.py --help` lists the settings.
 * `influence.py`: pull, the direct measure of influence
 * `turning.py`, `pigeons.py`, `common.py`: helpers
 
+## Versions of the paper
+
+* **Version 2** (December 26, 2026) corrects one sentence in Appendix A and the argument in Sec. V D that used it. Version 1
+  said about birds of equal influence that start turns on their own: the delay between two of them is never longer than their
+  response times. This is only true if all birds watch each other equally. If each bird watches only a few others, delays can
+  add up from bird to bird. A few other sentences are more exact now, and Eq. (A8) is new. All numbers and the main results are
+  the same.
+* **Version 1** (December 26, 2026) is in the history of this repository.
+
 ## How to cite
 
-M. N. Bettahar, Who turns first is not who leads: Turning delays cannot tell leadership from reaction time in flocks, preprint
-(December 26, 2026), https://github.com/mohauop/flock-turning-delays
+M. N. Bettahar, Who turns first is not who leads: Turning delays cannot tell leadership from reaction time in flocks, preprint,
+version 2 (December 26, 2026), https://github.com/mohauop/flock-turning-delays
 
 ## License
 
